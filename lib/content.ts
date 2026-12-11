@@ -161,9 +161,9 @@ export const footerCols: {
   {
     title: "Learn",
     links: [
+      { label: "Blog", href: "#" },
       { label: "Webinars", href: "#" },
       { label: "Academy", href: "#academy" },
-      { label: "Blog", href: "#" },
     ],
   },
   {
