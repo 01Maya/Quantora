@@ -138,6 +138,8 @@ The project can be deployed using **Vercel**.
 3. Configure the project settings if required.
 4. Deploy and access the live website.
 
+---
+
 ## 📄 License
 
 This project is licensed under the MIT License.
